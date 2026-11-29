@@ -2,7 +2,7 @@
 
 > Efficient discovery of synthetic lethal gene and reaction sets in genome-scale metabolic models.
 
-[![Paper DOI](https://img.shields.io/badge/Bioinformatics-10.1093%2Fbioinformatics%2Fbtv352-2ea44f)](https://academic.oup.com/bioinformatics/article/31/20/3299/195638/Fast-SL-an-efficient-algorithm-to-identify)
+[![Paper DOI](https://img.shields.io/badge/Bioinformatics-10.1093%2Fbioinformatics%2Fbtv352-2ea44f)](https://academic.oup.com/bioinformatics/article/31/20/3299/195638/Fast-SL-an-efficient-algorithm-to-identify) [![Protocol](https://img.shields.io/badge/Protocol-Methods_Mol_Biol-b45309)](https://doi.org/10.1007/978-1-4939-7528-0_14) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/fastsl/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Fast-SL is a parallelized workflow for identifying synthetic lethal (SL) relationships in metabolic networks. It accompanies the publication below and provides MATLAB scripts and sample data to reproduce the reported experiments and to adapt the pipeline to new genome-scale models.
 
@@ -16,8 +16,10 @@ Fast-SL is a parallelized workflow for identifying synthetic lethal (SL) relatio
 3. [Repository structure](#repository-structure)
 4. [Reproducibility resources](#reproducibility-resources)
 5. [Citing Fast-SL](#citing-fast-sl)
-6. [Maintainers & contact](#maintainers--contact)
-7. [Acknowledgements](#acknowledgements)
+6. [Learn more](#learn-more)
+7. [Maintainers & contact](#maintainers--contact)
+8. [Acknowledgements](#acknowledgements)
+9. [License](#license)
 
 ## Getting started
 
@@ -92,6 +94,16 @@ If you use this repository in academic work, please cite:
 }
 ```
 
+**Step-by-step protocol.** A detailed walkthrough is published in *Methods in Molecular Biology*. If you followed it, please also cite:
+
+> Karthik Raman, Aditya Pratapa, Omkar Mohite, Shankar Balachandran (2018). Computational Prediction of Synthetic Lethals in Genome-Scale Metabolic Models Using Fast-SL. *Methods Mol Biol* **1716**:315–336. [doi:10.1007/978-1-4939-7528-0_14](https://doi.org/10.1007/978-1-4939-7528-0_14)
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/fastsl](https://ramanlab.github.io/software/fastsl/): an overview, how others have used it, and related publications
+- **Python implementation:** https://github.com/RamanLab/FastSL-py
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
+
 ## Maintainers & contact
 
 Fast-SL is maintained by members of the [Raman Lab, IIT Madras](https://ramanlab.github.io/). For questions or contributions, please open an issue or email the corresponding authors listed in the publication.
@@ -104,3 +116,7 @@ Fast-SL is maintained by members of the [Raman Lab, IIT Madras](https://ramanlab
 - [Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI)](https://rbcdsai.iitm.ac.in/).
 
 <img title="IBSE logo" src="https://github.com/RBC-DSAI-IITM/rbc-dsai-iitm.github.io/blob/master/images/IBSE_logo.png" height="200" width="200"><img title="RBC-DSAI logo" src="https://github.com/RBC-DSAI-IITM/rbc-dsai-iitm.github.io/blob/master/images/logo.jpg" height="200" width="351">
+
+## License
+
+Released under the [MIT License](LICENSE).
